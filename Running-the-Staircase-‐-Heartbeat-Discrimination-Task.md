@@ -16,7 +16,7 @@ Prepare/Adjust the participants seated position
 > Make participants were sat upright, with legs uncrossed and arms rested lightly on the desk or arms of the chair. Check the participant is sitting in a position where they can reach the mouse without having to move. 
 
 Psychophysiology recording
-> Run the code, start recording and check the quality of the signal. Set the threshold for the peak detection within Spike to detect only the peak of the ECG trace (as below - when the code is running, the tones will play when 0.01 is shown in DigiMark channel)
+> Run the code, start recording and check the quality of the signal. Set the threshold for the peak detection within Spike to detect only the peak of the ECG trace (when the code is running, short vertical lines will appear for each peak detected in channel 7 (not shown), and the tones will play when 0.01 is shown in DigiMark channel)
 <img width="1077" height="174" alt="image" src="https://github.com/user-attachments/assets/9757c295-7c5b-4537-ba6d-519f144392c1" />
 
 ***
