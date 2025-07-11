@@ -1,5 +1,4 @@
-<img width="1590" height="512" alt="S_HDT_image" src="https://github.com/user-attachments/assets/00e74160-9bea-462f-929b-b4baa99840a8" />
-
+<img src="https://github.com/user-attachments/assets/21126073-fb3b-4c8a-b4d9-7511caa95cc1" />
 
 Welcome to the *_Staircase - Heartbeat Discrimination Task (S-HDT)_* wiki!
 Here you can find information about how to install and run the task.
