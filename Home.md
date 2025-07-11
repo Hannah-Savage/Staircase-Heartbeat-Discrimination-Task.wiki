@@ -1,5 +1,4 @@
-
-![image](https://github.com/user-attachments/assets/41951d48-2730-4b6a-81cd-26f29827ace2)
+<img width="1590" height="575" alt="S_HDT_image" src="https://github.com/user-attachments/assets/00e74160-9bea-462f-929b-b4baa99840a8" />
 
 
 Welcome to the *_Staircase - Heartbeat Discrimination Task (S-HDT)_* wiki!
