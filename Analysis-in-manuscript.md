@@ -1,4 +1,4 @@
-📝 **DATASETS** 📝
+📝 **Datasets** 📝
 
 *Reference Data: PSS and accuracy trajectories.*
 
@@ -7,7 +7,6 @@
 > Created using 
 
 > Generating
-
 
 *Simulated Null: Random responding*
 > 10000 simulated responses of random button presses.
@@ -38,14 +37,39 @@ We applied a 3-step pipeline to:
 
 Run the following scripts to run the analysis and generate the component figures used in the manuscript. Large figures for the manuscript were compiled in PowerPoint.
 
-
-`Simulated_participants_test_null_100_400`
+1. `Simulated_participants_test_null_100_400.ipynb`
 > *Simulated Null*
 
 > *Simulated Participants*
 
 
-`Simulated_participants_test_null_100_400`
+2. `Real_participants_test_null_100_400.ipynb`
 > *Real Participants*
 
->and comparisons between samples
+> Comparisons between S-HDT samples
+
+
+***
+**Other cardiac task analyses and between task comparisons**
+
+📝 **Datasets** 📝
+
+*Average scores for original HDT and HTT*
+> `average_merged_tasks_0503.csv`
+
+*Trial by trial data*
+> `merged_tasks_trial_by_trial_0503.tsv`
+
+
+👩‍💻 **Analysis** 👩‍💻
+
+3. Original HDT
+> `Orignal_HDT.ipynb`
+
+4. Heartbeat Tracking Task
+> `HTT.ipynb`
+
+5. Cross Task Comparisons
+> `Cross_task_validation.ipynb`
+
+
