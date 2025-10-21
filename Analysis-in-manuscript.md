@@ -43,7 +43,7 @@ Run the following scripts to run the analysis and generate the component figures
 > *Simulated Participants*
 
 
-2. `Real_participants_test_null_100_400.ipynb`
+2. [`Real_participants_test_null_100_400.ipynb`](https://github.com/Hannah-Savage/Staircase-Heartbeat-Discrimination-Task/wiki/Real_participants_test_null_100_400.ipynb)
 > *Real Participants*
 
 > Comparisons between S-HDT samples
