@@ -37,7 +37,7 @@ We applied a 3-step pipeline to:
 
 Run the following scripts to run the analysis and generate the component figures used in the manuscript. Large figures for the manuscript were compiled in PowerPoint.
 
-1. `Simulated_participants_test_null_100_400.ipynb`
+1. [`Simulated_participants_test_null_100_400.ipynb`](https://github.com/Hannah-Savage/Staircase-Heartbeat-Discrimination-Task/wiki/Simulated_participants_test_null_100_400.ipynb)
 > *Simulated Null*
 
 > *Simulated Participants*
