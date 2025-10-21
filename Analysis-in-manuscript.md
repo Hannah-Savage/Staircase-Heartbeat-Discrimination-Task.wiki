@@ -55,10 +55,10 @@ Run the following scripts to run the analysis and generate the component figures
 📝 **Datasets** 📝
 
 *Average scores for original HDT and HTT*
-> `average_merged_tasks_0503.csv`
+> `average_merged_tasks.csv`
 
 *Trial by trial data*
-> `merged_tasks_trial_by_trial_0503.tsv`
+> `merged_tasks_trial_by_trial.tsv`
 
 
 👩‍💻 **Analysis** 👩‍💻
